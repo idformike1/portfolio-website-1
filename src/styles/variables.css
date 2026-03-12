@@ -1,0 +1,46 @@
+/* variables.css */
+:root {
+  /* COLORS */
+  --color-bg-primary: #1C1D20;
+  --color-bg-secondary: #999D9E;
+  --color-bg-white: #FFFFFF;
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #1C1D20;
+  --color-accent-primary: #455CE9;
+  --color-accent-hover: #334BD3;
+
+  /* TYPOGRAPHY */
+  --font-primary: "Neue Montreal", "Inter", sans-serif;
+  --text-display-xl: clamp(3rem, 10vw, 10rem);
+  --text-display-lg: clamp(2.5rem, 8vw, 8rem);
+  --text-heading-xl: clamp(2rem, 5vw, 5rem);
+  --text-heading-lg: clamp(1.5rem, 3vw, 3rem);
+  --text-intro: clamp(1.2rem, 2.5vw, 2.5rem);
+  --text-body-lg: clamp(1rem, 1.2vw, 1.25rem);
+  --text-body-sm: clamp(0.875rem, 1vw, 1rem);
+
+  /* SPACING */
+  --container-padding: clamp(1.5em, 5vw, 5em);
+  --section-padding: clamp(5em, 15vh, 10em);
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 32px;
+  --space-lg: 64px;
+  --space-xl: 128px;
+
+  /* SHAPES */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 32px;
+  --radius-circle: 50%;
+
+  /* MOTION */
+  --duration-fast: 0.3s;
+  --duration-primary: 0.5s;
+  --duration-slow: 0.7s;
+  --duration-page: 0.8s;
+  --ease-primary: cubic-bezier(.7, 0, .3, 1);
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-expo: cubic-bezier(1, 0, 0, 1);
+}
